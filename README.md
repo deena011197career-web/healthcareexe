@@ -1,59 +1,65 @@
-📱 Health Management App
+📱 Curasynk - Health Management App
 
-This repository contains the compiled application (APK/EXE) for easy access and testing.
+**Latest Release:** `v1.0.1+2` (Build #2) | 📄 [View Changelog](CHANGELOG.md)
 
-⚠️ Note: Source code is not publicly available.
+This repository contains the compiled application bundles (`app-release.aab` / APK / EXE) built from the `healthmanagement` Flutter project.
 
-📦 Download
+⚠️ Note: Source code is private and not publicly available in this release repository.
 
-👉 Download the latest version from the Releases section:
+---
 
-APK (Android)
-EXE (Windows, if applicable)
-🚀 About the App
+### 📦 Download & Releases
 
-Health Management App is designed to help users:
+👉 Download the latest release (`v1.0.1+2`) from the repository or Releases section:
 
-Track personal health records
-Manage family member profiles
-Monitor daily health data
-Work completely offline
-📲 Installation
-Android (APK)
-Download the APK file
-Open it on your mobile
-Enable Install from unknown sources
-Install and use
-Windows (EXE)
-Download the EXE file
-Double-click to run
-Follow on-screen instructions
-🔒 Source Code Availability
+- 🤖 **Android Bundle (AAB)**: [`app-release.aab`](app-release.aab) *(Built Aug 23, 2026)*
+- 💻 **Windows Application (EXE)**: *(Available in Releases)*
 
-This repository does NOT include source code.
+---
 
-❌ Code is private
-❌ Modification is not allowed
-❌ Redistribution is not allowed
-📄 License
+### 🚀 About the App
 
-All Rights Reserved
+**Curasynk Health Management App** is designed to help users:
+- Track personal health records
+- Manage family member profiles
+- Monitor daily health data
+- Work completely offline
 
-This repository is intended only for:
+---
 
-App distribution
-Testing purposes
+### 📲 Installation
 
-Unauthorized use, reproduction, or distribution is prohibited.
+#### Android (AAB / APK)
+1. Download the `app-release.aab` or APK file from releases.
+2. Open/Install on your mobile device (or publish to Google Play Console).
 
-👨‍💻 Developer
+#### Windows (EXE)
+1. Download the EXE file.
+2. Double-click to run and follow on-screen instructions.
 
-Developed and maintained by Deenadayalan Kalaivanan
+---
 
-⭐ Support
+### 🔒 Source Code Availability
 
-If you find this app useful, consider giving a ⭐ to the repository!
+This repository is strictly for binary distribution.
 
-🔮 Future Updates
-New features and improvements will be released via GitHub Releases
-Stay tuned 🚀
+- ❌ Code is private
+- ❌ Modification is not allowed
+- ❌ Redistribution is not allowed
+
+---
+
+### 📄 License
+
+All Rights Reserved. This repository is intended only for app distribution and testing purposes.
+
+---
+
+### 👨‍💻 Developer
+
+Developed and maintained by **Deenadayalan Kalaivanan**
+
+---
+
+### 🔮 Future Updates
+New features and build improvements will be tracked in [CHANGELOG.md](CHANGELOG.md) and released via GitHub.
