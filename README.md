@@ -1,65 +1,44 @@
-📱 Curasynk - Health Management App
+# ?? Curasynk � Health Management App Releases
 
-**Latest Release:** `v1.0.1+2` (Build #2) | 📄 [View Changelog](CHANGELOG.md)
+**Latest Release:** 1.0.1+2 (Build #2) | ?? [View Changelog](CHANGELOG.md)
 
-This repository contains the compiled application bundles (`app-release.aab` / APK / EXE) built from the `healthmanagement` Flutter project.
+This repository contains the compiled application distribution binaries (pp-release.apk & pp-release.aab) built from the healthmanagement Flutter project.
 
-⚠️ Note: Source code is private and not publicly available in this release repository.
-
----
-
-### 📦 Download & Releases
-
-👉 Download the latest release (`v1.0.1+2`) from the repository or Releases section:
-
-- 🤖 **Android Bundle (AAB)**: [`app-release.aab`](app-release.aab) *(Built Aug 23, 2026)*
-- 💻 **Windows Application (EXE)**: *(Available in Releases)*
+> ?? **Note:** The source code repository is located at [CuraSynK-Repo](https://github.com/Deenadayalan369/CuraSynK-Repo).
 
 ---
 
-### 🚀 About the App
+## ?? Download & Install
 
-**Curasynk Health Management App** is designed to help users:
-- Track personal health records
-- Manage family member profiles
-- Monitor daily health data
-- Work completely offline
+Download the latest release binaries below:
 
----
-
-### 📲 Installation
-
-#### Android (AAB / APK)
-1. Download the `app-release.aab` or APK file from releases.
-2. Open/Install on your mobile device (or publish to Google Play Console).
-
-#### Windows (EXE)
-1. Download the EXE file.
-2. Double-click to run and follow on-screen instructions.
+| File | Format | Target Platform | Description |
+| :--- | :--- | :--- | :--- |
+| ?? [**pp-release.apk**](app-release.apk) | .apk (73 MB) | **Android Phone** | **Direct Phone Install**: Download and tap to install directly on Android. |
+| ?? [**pp-release.aab**](app-release.aab) | .aab (54 MB) | **Google Play Store** | **Play Store Bundle**: Upload file to Google Play Console for Play Store publishing. |
 
 ---
 
-### 🔒 Source Code Availability
+## ?? How to Install pp-release.apk on Android
 
-This repository is strictly for binary distribution.
-
-- ❌ Code is private
-- ❌ Modification is not allowed
-- ❌ Redistribution is not allowed
-
----
-
-### 📄 License
-
-All Rights Reserved. This repository is intended only for app distribution and testing purposes.
+1. Download **[pp-release.apk](app-release.apk)** to your Android mobile device.
+2. Tap the downloaded .apk file.
+3. If prompted by Android, tap **Settings** and toggle **"Allow from this source"** (Install Unknown Apps).
+4. Tap **Install** and open **Curasynk**.
 
 ---
 
-### 👨‍💻 Developer
+## ?? About the App
 
-Developed and maintained by **Deenadayalan Kalaivanan**
+**Curasynk Health Management App** is designed for 100% offline, local health tracking:
+- ??????????? Manage multiple family member profiles.
+- ?? Track disease histories, conditions, and treatments.
+- ? Smart medication alarms and reminders with local notification support.
+- ?? View medical document PDFs and images offline.
 
 ---
 
-### 🔮 Future Updates
-New features and build improvements will be tracked in [CHANGELOG.md](CHANGELOG.md) and released via GitHub.
+## ????? Developer & License
+
+Developed and maintained by **Deenadayalan Kalaivanan**.  
+All Rights Reserved.
